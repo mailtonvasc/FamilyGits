@@ -17,3 +17,6 @@ median_v <- median(v) #calculates the median!
 
 Q1_v <- quantile(v, 0.25)
 Q3_v <- quantile(v, 0.75) 
+
+#MV: I am adding another command with a mistake, please check that up, correct it and add another faulty one
+standard_deviation <- sd.d(v)
