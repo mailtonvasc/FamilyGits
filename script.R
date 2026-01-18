@@ -19,4 +19,8 @@ Q1_v <- quantile(v, 0.25)
 Q3_v <- quantile(v, 0.75) 
 
 #MV: I am adding another command with a mistake, please check that up, correct it and add another faulty one
-standard_deviation <- sd.d(v)
+standard_deviation <- sd(v)
+
+#JK: I have fixed Mailton's mistaken script "standard_deviation <- sd.d(v) Here is my next puzzle
+
+print('I don't know man, you're the chicken`)
